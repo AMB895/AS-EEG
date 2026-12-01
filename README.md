@@ -19,7 +19,7 @@ Some files/folders need to be updated/ made for script to run:
     - `subtasksavepath` = folder to save individual data structures for each subject
 - In `C_ersp.m`:
     - `maindir` = directory where ERSP data was saved
-    - ``taskdir_ersp` = where to save large 4D matrix for each task (AS or VGS)
+    - `taskdir_ersp` = where to save large 4D matrix for each task (AS or VGS)
 - In `C_clusterersp.m`:
     - `resultsdir` = where to save table generated
     - `tfcedir` = where to save TFCE outputs
